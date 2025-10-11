@@ -1,0 +1,129 @@
+/* ================================
+   Navbar Styles
+================================== */
+.navbar {
+  padding: 0.8rem 1rem;
+  background-color: #ffffff !important; /* White navbar */
+  border-bottom: 1px solid #eaeaea;     /* Subtle bottom border */
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #007bff !important; /* Brand color stays blue */
+}
+
+.navbar-nav .nav-link {
+  color: #333 !important; /* Dark links */
+  margin-left: 10px;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #007bff !important; /* Hover turns blue */
+}
+
+/* ================================
+   User Icon Styling
+================================== */
+.navbar-user-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #007bff;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.navbar-user-icon:hover {
+  transform: scale(1.1);
+}
+
+/* ================================
+   Dropdown Menu Styling
+================================== */
+.dropdown-menu {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 150px;
+  padding: 5px 0;
+  z-index: 1000;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  color: #333;
+}
+
+.dropdown-item:hover {
+  background: #f5f5f5;
+}
+
+/* ================================
+   Home Page Styles
+================================== */
+.button-group {
+  display: flex;
+  gap: 15px;
+}
+
+.user-icon-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.user-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #007bff;
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  min-height: calc(100vh - 60px - 40px);
+  padding: 60px 80px;
+  background: url("/home1.jpg") left center/cover no-repeat;
+  color: white;
+  position: relative;
+}
+
+.home-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.home-container > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ================================
+   Footer Styles
+================================== */
+footer {
+  background-color: #f8f9fa;
+  color: #333;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+}
